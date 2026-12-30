@@ -147,6 +147,10 @@ await call_agent_async(long_text)
 6. Luego puede `main_agent`tomar el resuemn y formular su respuesta final al usuario
 
 
+## ¿Hablamos?
+
+¿Quieres aplicar agentes de IA en tu empresa? Escríbeme a [hola@javilazaro.es](mailto:hola@javilazaro.es?subject=Agentes%20de%20IA%20para%20mi%20empresa) y cuéntame qué te gustaría automatizar.
+
 ## El colaboración con:
 ![LIN3S](https://github.com/pichu2707/gdg-ponferrada/blob/master/images/logos/LIN3S-white.png)
 
